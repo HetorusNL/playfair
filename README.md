@@ -1,6 +1,8 @@
 # PlayFair Encryption and Decryption
 
 This repository contains a PlayFair class that can be used to encrypt/decrypt messages using the PlayFair cipher.
+The environment is managed using `uv`, and can be installed using `uv sync`.
+The unittests can be run with `ptw` using `uv run ptw --now .` inside the environment.
 
 ## Functionality
 

@@ -36,9 +36,7 @@ class TestPlayFair(unittest.TestCase):
         self.assertEqual(playfair_key._validate_keying_material("z"), "z")
         letters_and_space = "abcdefghijklmnopqrstuvwxyz "
         letters = "abcdefghiklmnopqrstuvwxyz"  # note, without substitute char
-        self.assertEqual(
-            playfair_key._validate_keying_material(letters_and_space), letters
-        )
+        self.assertEqual(playfair_key._validate_keying_material(letters_and_space), letters)
 
     def test_03_generate_key(self):
         playfair_key = PlayFairKey()
@@ -184,15 +182,21 @@ class TestPlayFair(unittest.TestCase):
 
         # first char
         cl = playfair_key.char_location("a")
+        self.assertIsNotNone(cl)
+        assert cl is not None
         self.assertEqual(cl.row, 0)
         self.assertEqual(cl.col, 0)
 
         # char at the end of the first row
         cl = playfair_key.char_location("e")
+        self.assertIsNotNone(cl)
+        assert cl is not None
         self.assertEqual(cl.row, 0)
         self.assertEqual(cl.col, 4)
 
         # char at the center of the second row
         cl = playfair_key.char_location("h")
+        self.assertIsNotNone(cl)
+        assert cl is not None
         self.assertEqual(cl.row, 1)
         self.assertEqual(cl.col, 2)
